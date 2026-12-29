@@ -1,249 +1,45 @@
- <!DOCTYPE html><!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MARIYAM SALON - Faisalabad</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Mariyam Salon</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-html,body{overflow-x:hidden;width:100%;max-width:100%}
-body{background:#fff0f5;color:#2d0a1a;line-height:1.6}
-img{max-width:100%;display:block}
-header{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 5%;background:rgba(255,255,255,.97);box-shadow:0 5px 20px rgba(0,0,0,.1)}
-.logo{font-family:'Playfair Display',serif;font-size:24px;font-weight:900;color:#c2185b}
-.logo span{color:#ff4081}
-.logo small{display:block;font-size:10px;letter-spacing:3px;color:#888;font-family:'Inter',sans-serif}
-.wa{background:#25D366;color:#fff;padding:11px 18px;border-radius:30px;text-decoration:none;font-weight:800;white-space:nowrap;animation:pulse 1.5s infinite}
-@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.06)}100%{transform:scale(1)}}
-.hero{background:linear-gradient(rgba(194,24,91,.78),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200');background-size:cover;background-position:center;text-align:center;padding:80px 6%}
-.hero h1{font-family:'Playfair Display',serif;font-size:52px;color:#fff;line-height:1.1}
-.hero h1 span{color:#ffeb3b}
-.hero p{color:#fff;margin:18px auto;max-width:650px;font-size:17px}
-.btn1{background:#ffeb3b;color:#000;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;margin:6px}
-.btn2{border:2px solid #fff;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin:6px}
-.offerbar{background:#c2185b;color:#fff;padding:12px 16px;text-align:center;font-weight:800}
-section{padding:55px 5%;max-width:1200px;margin:auto}
-h2{font-family:'Playfair Display',serif;font-size:36px;text-align:center}
-.sub{text-align:center;color:#777;margin:10px auto 6px;max-width:650px}
-.pink{color:#c2185b}
-.cat{margin:42px 0 6px;font-family:'Playfair Display',serif;font-size:27px;border-left:6px solid #ff4081;padding-left:14px;color:#c2185b}
-.catp{color:#777;margin-bottom:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:22px;margin-top:18px}
-.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(194,24,91,.15)}
-.card img{width:100%;height:300px;object-fit:cover}
-.info{padding:18px}
-.badge{background:#ff4081;color:#fff;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}
-.info h3{margin:12px 0 5px;font-size:19px}
-.info p{color:#777;font-size:14px}
-.price{font-size:22px;font-weight:800;color:#c2185b;margin:12px 0}
-.order{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;text-decoration:none;font-weight:800}
-.call{display:block;text-align:center;border:1px solid #ddd;color:#333;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:8px}
-.box{background:#fff;border-radius:25px;padding:38px 24px;text-align:center;box-shadow:0 10px 30px rgba(194,24,91,.12)}
-.offer{background:linear-gradient(45deg,#c2185b,#ff4081);color:#fff;border-radius:25px;padding:40px 24px;text-align:center}
-.offer a{background:#fff;color:#c2185b;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;margin-top:16px}
-.contact{background:#2d0a1a;color:#fff;border-radius:25px;padding:40px 24px;text-align:center}
-.contact p{color:#ddd;margin:12px 0}
-footer{padding:25px 16px;text-align:center;color:#888}
-@media(max-width:700px){.hero h1{font-size:38px}h2{font-size:30px}.logo{font-size:20px}}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:hidden;font-family:Georgia,serif;background:#0d0d0f;color:#fff}
+.wrap{max-width:480px;margin:auto;padding:24px 18px 90px}
+.small{letter-spacing:3px;color:#f2b8c6;font-size:13px}
+h1{font-size:44px;line-height:1.1;margin:14px 0}
+h1 i{color:#f2b8c6}
+p{color:#ccc;line-height:1.6;font-family:Arial,sans-serif}
+.btn{display:block;text-align:center;background:#f2b8c6;color:#111;padding:16px;border-radius:40px;text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;margin:22px 0}
+img{width:100%;border-radius:22px;margin:10px 0}
+h2{font-size:34px;margin:36px 0 8px}
+.card{background:#1a1a1e;border-radius:22px;padding:18px;margin:14px 0;font-family:Arial,sans-serif}
+.card b{font-size:19px}
+.price{color:#f2b8c6;font-size:20px;font-weight:bold;margin-top:6px}
+.wa{position:fixed;left:18px;right:18px;bottom:16px;background:#25D366;color:#fff;text-align:center;padding:16px;border-radius:40px;text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;max-width:444px;margin:auto}
 </style>
 </head>
 <body>
-
-<header>
-<div class="logo">MARIYAM <span>SALON</span><small>FAISALABAD - BEAUTY AND CARE</small></div>
-<a class="wa" href="https://wa.me/923019485263" target="_blank">WhatsApp</a>
-</header>
-
-<div class="hero">
-<p style="letter-spacing:3px;font-weight:800;color:#ffeb3b">MARIYAM SALON - FAISALABAD</p>
-<h1>Ab Har Larki<br><span>Lagegi Pari</span><br>Jaise Dulhan</h1>
-<p>Bridal makeup, facial, haircut aur mehndi, sab kuch ek hi jagah. Neeche services aur prices dekhen, phir WhatsApp par apni booking karen.</p>
-<a class="btn1" href="#services">Services Dekhen</a>
-<a class="btn2" href="tel:03019485263">Call 0301-9485263</a>
+<div class="wrap">
+<div class="small">MARIYAM SALON</div>
+<h1>Beauty,<br><i>reimagined</i><br>for you.</h1>
+<p>Bridal makeup, hair, skin aur nails. Ghar jaisa mahaul, professional kaam, aur booking sirf ek click pe.</p>
+<a class="btn" href="https://wa.me/923019485263">Book Appointment →</a>
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800">
+<h2>Services & Prices</h2>
+<p>Saari prices saaf likhi hain, koi chhupa kharcha nahi.</p>
+<div class="card"><b>Bridal Makeup</b><div class="price">Rs. 15,000 se shuru</div></div>
+<div class="card"><b>Party Makeup</b><div class="price">Rs. 3,500</div></div>
+<div class="card"><b>Hair Cutting & Styling</b><div class="price">Rs. 1,500</div></div>
+<div class="card"><b>Facial & Skin Care</b><div class="price">Rs. 2,500</div></div>
+<div class="card"><b>Mehndi</b><div class="price">Rs. 1,000 se shuru</div></div>
+<h2>Timing</h2>
+<p>Roz subah 11 baje se raat 9 baje tak.<br>Booking ke liye WhatsApp kar dein, hum time confirm kar denge.</p>
+<h2>Hamari Pehchan</h2>
+<p>Saaf suthra mahaul, achi quality ki products, aur har client ko pura waqt. Pehli dafa aane walon ke liye khaas discount.</p>
 </div>
-
-<div class="offerbar">BRIDAL PACKAGE PAR KHAS DISCOUNT - BOOKING WHATSAPP PAR KAREN</div>
-
-<section id="services">
-<h2>Hamari <span class="pink">Services</span></h2>
-<p class="sub">Services teen hison me hain: bridal, hair aur skin. Jo service chahiye, us ke neeche wale button se seedha WhatsApp par booking karen.</p>
-
-<h3 class="cat">1. Bridal Services</h3>
-<p class="catp">Dulhan ke liye mukammal tayyari, makeup se mehndi tak.</p>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800" alt="Bridal Makeup"><div class="info"><span class="badge">BRIDAL - BEST SELLER</span><h3>Bridal Makeup</h3><p>HD makeup, hairstyle aur dupatta setting shamil.</p><div class="price">Rs. 15,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Bridal Makeup ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=800" alt="Party Makeup"><div class="info"><span class="badge">BRIDAL</span><h3>Party Makeup</h3><p>Shadi aur party ke liye soft glam look.</p><div class="price">Rs. 3,500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Party Makeup ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=800" alt="Mehndi"><div class="info"><span class="badge">BRIDAL</span><h3>Mehndi</h3><p>Bridal aur simple, dono tarah ke design.</p><div class="price">Rs. 500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Mehndi lagwani hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-</div>
-
-<h3 class="cat">2. Hair Services</h3>
-<p class="catp">Haircut, color aur treatment, baalon ki mukammal dekh bhaal.</p>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800" alt="Haircut"><div class="info"><span class="badge">HAIR</span><h3>Haircut aur Styling</h3><p>Har tarah ke cut, blow dry shamil.</p><div class="price">Rs. 1,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Haircut ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800" alt="Hair Color"><div class="info"><span class="badge">HAIR</span><h3>Hair Color</h3><p>Global color, highlights aur streaks.</p><div class="price">Rs. 4,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Hair Color karwana hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800" alt="Keratin"><div class="info"><span class="badge">HAIR</span><h3>Keratin aur Rebonding</h3><p>Seedhay, naram aur chamakdar baal.</p><div class="price">Rs. 8,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Keratin karwana hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-</div>
-
-<h3 class="cat">3. Skin Services</h3>
-<p class="catp">Facial, cleanup aur wax, saaf aur nikharri hui jild ke liye.</p>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800" alt="Facial"><div class="info"><span class="badge">SKIN</span><h3>Facial</h3><p>Hydra aur whitening facial, har skin type ke liye.</p><div class="price">Rs. 2,500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Facial ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800" alt="Cleanup"><div class="info"><span class="badge">SKIN</span><h3>Cleanup</h3><p>Deep cleansing, blackheads ka mukammal ilaj.</p><div class="price">Rs. 1,200 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Cleanup ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800" alt="Manicure Pedicure"><div class="info"><span class="badge">SKIN</span><h3>Manicure aur Pedicure</h3><p>Haathon aur paon ki mukammal dekh bhaal.</p><div class="price">Rs. 1,500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Manicure Pedicure ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-</div>
-</section>
-
-<section>
-<div class="box">
-<h2>Hamare <span class="pink">Baare Me</span></h2>
-<p class="sub">Mariyam Salon Faisalabad me har larki ko saaf suthray mahol me behtareen service deta hai. Bridal ho ya rozana ki dekh bhaal, har kaam aap ki pasand aur skin type ke mutabiq kiya jata hai.</p>
-</div>
-</section>
-
-<section>
-<div class="offer">
-<h2>Bridal Package Offer</h2>
-<p>Bridal makeup ke sath facial aur mehndi par khas discount. Tariq pehle book karen, shadiyon ke season me jagah jaldi bhar jati hai.</p>
-<a href="https://wa.me/923019485263?text=Mujhe Bridal Package ki tafseel chahiye" target="_blank">Package Ki Tafseel Len</a>
-</div>
-</section>
-
-<section>
-<div class="contact">
-<h2>Visit <span style="color:#ff4081">Mariyam Salon</span></h2>
-<p>Location: Faisalabad</p>
-<p>Timing: Rozana subah 11 baje se raat 9 baje tak</p>
-<h3 style="font-size:30px">0301-9485263</h3>
-<br>
-<a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalamualaikum, mujhe salon ki booking karni hai" target="_blank">WhatsApp Par Baat Karen</a>
-</div>
-</section>
-
-<footer>2026 MARIYAM SALON - Faisalabad - 0301-9485263</footer>
-</body>
-</html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MARIYAM SALON - Faisalabad</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-html,body{overflow-x:hidden;width:100%;max-width:100%}
-body{background:#fff0f5;color:#2d0a1a;line-height:1.6}
-img{max-width:100%;display:block}
-header{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 5%;background:rgba(255,255,255,.97);box-shadow:0 5px 20px rgba(0,0,0,.1)}
-.logo{font-family:'Playfair Display',serif;font-size:24px;font-weight:900;color:#c2185b}
-.logo span{color:#ff4081}
-.logo small{display:block;font-size:10px;letter-spacing:3px;color:#888;font-family:'Inter',sans-serif}
-.wa{background:#25D366;color:#fff;padding:11px 18px;border-radius:30px;text-decoration:none;font-weight:800;white-space:nowrap;animation:pulse 1.5s infinite}
-@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.06)}100%{transform:scale(1)}}
-.hero{background:linear-gradient(rgba(194,24,91,.78),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200');background-size:cover;background-position:center;text-align:center;padding:80px 6%}
-.hero h1{font-family:'Playfair Display',serif;font-size:52px;color:#fff;line-height:1.1}
-.hero h1 span{color:#ffeb3b}
-.hero p{color:#fff;margin:18px auto;max-width:650px;font-size:17px}
-.btn1{background:#ffeb3b;color:#000;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;margin:6px}
-.btn2{border:2px solid #fff;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin:6px}
-.offerbar{background:#c2185b;color:#fff;padding:12px 16px;text-align:center;font-weight:800}
-section{padding:55px 5%;max-width:1200px;margin:auto}
-h2{font-family:'Playfair Display',serif;font-size:36px;text-align:center}
-.sub{text-align:center;color:#777;margin:10px auto 6px;max-width:650px}
-.pink{color:#c2185b}
-.cat{margin:42px 0 6px;font-family:'Playfair Display',serif;font-size:27px;border-left:6px solid #ff4081;padding-left:14px;color:#c2185b}
-.catp{color:#777;margin-bottom:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:22px;margin-top:18px}
-.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(194,24,91,.15)}
-.card img{width:100%;height:300px;object-fit:cover}
-.info{padding:18px}
-.badge{background:#ff4081;color:#fff;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}
-.info h3{margin:12px 0 5px;font-size:19px}
-.info p{color:#777;font-size:14px}
-.price{font-size:22px;font-weight:800;color:#c2185b;margin:12px 0}
-.order{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;text-decoration:none;font-weight:800}
-.call{display:block;text-align:center;border:1px solid #ddd;color:#333;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:8px}
-.box{background:#fff;border-radius:25px;padding:38px 24px;text-align:center;box-shadow:0 10px 30px rgba(194,24,91,.12)}
-.offer{background:linear-gradient(45deg,#c2185b,#ff4081);color:#fff;border-radius:25px;padding:40px 24px;text-align:center}
-.offer a{background:#fff;color:#c2185b;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;margin-top:16px}
-.contact{background:#2d0a1a;color:#fff;border-radius:25px;padding:40px 24px;text-align:center}
-.contact p{color:#ddd;margin:12px 0}
-footer{padding:25px 16px;text-align:center;color:#888}
-@media(max-width:700px){.hero h1{font-size:38px}h2{font-size:30px}.logo{font-size:20px}}
-</style>
-</head>
-<body>
-
-<header>
-<div class="logo">MARIYAM <span>SALON</span><small>FAISALABAD - BEAUTY AND CARE</small></div>
-<a class="wa" href="https://wa.me/923019485263" target="_blank">WhatsApp</a>
-</header>
-
-<div class="hero">
-<p style="letter-spacing:3px;font-weight:800;color:#ffeb3b">MARIYAM SALON - FAISALABAD</p>
-<h1>Ab Har Larki<br><span>Lagegi Pari</span><br>Jaise Dulhan</h1>
-<p>Bridal makeup, facial, haircut aur mehndi, sab kuch ek hi jagah. Neeche services aur prices dekhen, phir WhatsApp par apni booking karen.</p>
-<a class="btn1" href="#services">Services Dekhen</a>
-<a class="btn2" href="tel:03019485263">Call 0301-9485263</a>
-</div>
-
-<div class="offerbar">BRIDAL PACKAGE PAR KHAS DISCOUNT - BOOKING WHATSAPP PAR KAREN</div>
-
-<section id="services">
-<h2>Hamari <span class="pink">Services</span></h2>
-<p class="sub">Services teen hison me hain: bridal, hair aur skin. Jo service chahiye, us ke neeche wale button se seedha WhatsApp par booking karen.</p>
-
-<h3 class="cat">1. Bridal Services</h3>
-<p class="catp">Dulhan ke liye mukammal tayyari, makeup se mehndi tak.</p>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800" alt="Bridal Makeup"><div class="info"><span class="badge">BRIDAL - BEST SELLER</span><h3>Bridal Makeup</h3><p>HD makeup, hairstyle aur dupatta setting shamil.</p><div class="price">Rs. 15,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Bridal Makeup ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=800" alt="Party Makeup"><div class="info"><span class="badge">BRIDAL</span><h3>Party Makeup</h3><p>Shadi aur party ke liye soft glam look.</p><div class="price">Rs. 3,500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Party Makeup ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=800" alt="Mehndi"><div class="info"><span class="badge">BRIDAL</span><h3>Mehndi</h3><p>Bridal aur simple, dono tarah ke design.</p><div class="price">Rs. 500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Mehndi lagwani hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-</div>
-
-<h3 class="cat">2. Hair Services</h3>
-<p class="catp">Haircut, color aur treatment, baalon ki mukammal dekh bhaal.</p>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800" alt="Haircut"><div class="info"><span class="badge">HAIR</span><h3>Haircut aur Styling</h3><p>Har tarah ke cut, blow dry shamil.</p><div class="price">Rs. 1,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Haircut ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800" alt="Hair Color"><div class="info"><span class="badge">HAIR</span><h3>Hair Color</h3><p>Global color, highlights aur streaks.</p><div class="price">Rs. 4,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Hair Color karwana hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800" alt="Keratin"><div class="info"><span class="badge">HAIR</span><h3>Keratin aur Rebonding</h3><p>Seedhay, naram aur chamakdar baal.</p><div class="price">Rs. 8,000 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Keratin karwana hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-</div>
-
-<h3 class="cat">3. Skin Services</h3>
-<p class="catp">Facial, cleanup aur wax, saaf aur nikharri hui jild ke liye.</p>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800" alt="Facial"><div class="info"><span class="badge">SKIN</span><h3>Facial</h3><p>Hydra aur whitening facial, har skin type ke liye.</p><div class="price">Rs. 2,500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Facial ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800" alt="Cleanup"><div class="info"><span class="badge">SKIN</span><h3>Cleanup</h3><p>Deep cleansing, blackheads ka mukammal ilaj.</p><div class="price">Rs. 1,200 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Cleanup ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800" alt="Manicure Pedicure"><div class="info"><span class="badge">SKIN</span><h3>Manicure aur Pedicure</h3><p>Haathon aur paon ki mukammal dekh bhaal.</p><div class="price">Rs. 1,500 se shuru</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Manicure Pedicure ki booking karni hai" target="_blank">WhatsApp Par Booking Karen</a><a class="call" href="tel:03019485263">Call 0301-9485263</a></div></div>
-</div>
-</section>
-
-<section>
-<div class="box">
-<h2>Hamare <span class="pink">Baare Me</span></h2>
-<p class="sub">Mariyam Salon Faisalabad me har larki ko saaf suthray mahol me behtareen service deta hai. Bridal ho ya rozana ki dekh bhaal, har kaam aap ki pasand aur skin type ke mutabiq kiya jata hai.</p>
-</div>
-</section>
-
-<section>
-<div class="offer">
-<h2>Bridal Package Offer</h2>
-<p>Bridal makeup ke sath facial aur mehndi par khas discount. Tariq pehle book karen, shadiyon ke season me jagah jaldi bhar jati hai.</p>
-<a href="https://wa.me/923019485263?text=Mujhe Bridal Package ki tafseel chahiye" target="_blank">Package Ki Tafseel Len</a>
-</div>
-</section>
-
-<section>
-<div class="contact">
-<h2>Visit <span style="color:#ff4081">Mariyam Salon</span></h2>
-<p>Location: Faisalabad</p>
-<p>Timing: Rozana subah 11 baje se raat 9 baje tak</p>
-<h3 style="font-size:30px">0301-9485263</h3>
-<br>
-<a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalamualaikum, mujhe salon ki booking karni hai" target="_blank">WhatsApp Par Baat Karen</a>
-</div>
-</section>
-
-<footer>2026 MARIYAM SALON - Faisalabad - 0301-9485263</footer>
+<a class="wa" href="https://wa.me/923019485263">WhatsApp pe Booking Karein</a>
 </body>
 </html>
