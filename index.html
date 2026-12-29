@@ -2,87 +2,85 @@
 <html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mariyam Salon</title>
+<title>Luxury Beauty Salon</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 html,body{overflow-x:hidden;background:#0d0d0f;color:#fff;font-family:Georgia,serif}
-.wrap{max-width:480px;margin:auto;padding:24px 18px 40px}
+.side{position:fixed;left:0;top:0;bottom:0;width:58px;background:#151518;display:flex;flex-direction:column;align-items:center;padding-top:90px;gap:42px;z-index:10}
+.side a{color:#fff;text-decoration:none;font-size:24px}
+.main{margin-left:58px;padding:24px 16px 50px;max-width:500px}
 @keyframes up{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
 @keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
 .anim{animation:up .9s ease both}
 .d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
 .small{letter-spacing:3px;color:#f2b8c6;font-size:13px}
-h1{font-size:46px;line-height:1.1;margin:14px 0}
+h1{font-size:42px;line-height:1.12;margin:14px 0}
 h1 i{color:#f2b8c6}
 p{color:#ccc;line-height:1.6;font-family:Arial}
-.btn{display:block;width:100%;text-align:center;background:#f2b8c6;color:#111;padding:16px;border:0;border-radius:40px;font-weight:bold;font-family:Arial;font-size:16px;margin:16px 0;cursor:pointer}
-.btn2{background:#1c1c20;color:#f2b8c6;border:1px solid #f2b8c6}
-.hero{width:100%;height:420px;object-fit:cover;border-radius:24px;animation:zoom 2s ease both}
-h2{font-size:34px;margin:38px 0 10px}
-#gallery{display:none;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-#gallery img{width:100%;height:190px;object-fit:cover;border-radius:18px;transition:.4s}
-#gallery img:hover{transform:scale(1.05)}
-.card{background:#1a1a1e;border-radius:20px;padding:17px;margin:12px 0;font-family:Arial;animation:up .8s ease both}
-.price{color:#f2b8c6;font-weight:bold;font-size:20px;margin-top:5px}
+.btn{display:block;width:100%;text-align:center;background:#f2b8c6;color:#111;padding:16px;border:0;border-radius:40px;font-weight:bold;font-family:Arial;font-size:16px;margin:18px 0;cursor:pointer;text-decoration:none}
+.hero{width:100%;height:400px;object-fit:cover;border-radius:24px;animation:zoom 2s ease both}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.grid img{width:100%;height:200px;object-fit:cover;border-radius:18px}
+h2{font-size:36px;margin:42px 0 12px}
+.card{background:#1a1a1e;border-radius:20px;overflow:hidden;margin:16px 0;font-family:Arial}
+.card img{width:100%;height:230px;object-fit:cover}
+.card div{padding:16px}
+.price{color:#f2b8c6;font-weight:bold;font-size:21px;margin-top:5px}
 label{font-family:Arial;color:#f2b8c6;display:block;margin:18px 0 7px}
 select,input{width:100%;padding:15px;border-radius:14px;border:1px solid #444;background:#1a1a1e;color:#fff;font-size:16px}
 #total{font-family:Arial;font-size:22px;color:#f2b8c6;margin:18px 0;font-weight:bold}
 .wa{background:#25D366;color:#fff}
 </style></head><body>
-<div class="wrap">
-<div class="small anim">MARIYAM SALON</div>
-<h1 class="anim d1">Beauty,<br><i>reimagined</i><br>for you.</h1>
-<p class="anim d2">Bridal makeup, hair, skin aur nails. Professional kaam, saaf mahaul, booking sirf ek click pe.</p>
-<img class="hero anim d3" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800">
-<button class="btn" onclick="showGallery()">📸 Saari Pics Dekhein</button>
-<div id="gallery">
-<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600">
-<img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=600">
-<img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600">
-<img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=600">
-<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600">
-<img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600">
+<div class="side">
+<a href="#home">⌂</a><a href="#services">✦</a>
+<a href="#gallery">▦</a><a href="#booking">♡</a>
 </div>
-<h2>Services & Prices</h2>
-<div class="card"><b>Bridal Makeup</b><div class="price">Rs. 15,000</div></div>
-<div class="card"><b>Party Makeup</b><div class="price">Rs. 3,500</div></div>
-<div class="card"><b>Hair Cutting & Styling</b><div class="price">Rs. 1,500</div></div>
-<div class="card"><b>Facial & Skin Care</b><div class="price">Rs. 2,500</div></div>
-<div class="card"><b>Mehndi</b><div class="price">Rs. 1,000</div></div>
-
-<h2>Booking Karein</h2>
+<div class="main" id="home">
+<div class="small anim">LUXURY BEAUTY SALON</div>
+<h1 class="anim d1">Beauty,<br><i>reimagined</i><br>for you.</h1>
+<p class="anim d2">Bridal makeup, mehndi, hair aur skin care. Pakistani dulhan ke liye khaas packages, booking sirf ek click pe.</p>
+<a class="btn anim d3" href="#booking">Book Appointment →</a>
+<img class="hero" src="Hero-Image3.png">
+<div class="grid">
+<img src="bridal-2.webp">
+<img src="IMG-20261229-WA0002.jpg">
+<img src="IMG-20261229-WA0004.jpg">
+<img src="IMG-20261229-WA0006.jpg">
+</div>
+<h2 id="services">Services & Prices</h2>
+<div class="card"><img src="bridal-2.webp"><div><b>Bridal Makeup</b><div class="price">Rs. 15,000</div></div></div>
+<div class="card"><img src="Best-Hair-Salon-in-Islamabad-Pakistan.jpg"><div><b>Party Makeup</b><div class="price">Rs. 3,500</div></div></div>
+<div class="card"><div><b>Mehndi</b><div class="price">Rs. 1,000</div></div></div>
+<div class="card"><div><b>Hair Cutting & Styling</b><div class="price">Rs. 1,500</div></div></div>
+<div class="card"><div><b>Facial & Skin Care</b><div class="price">Rs. 2,500</div></div></div>
+<h2 id="gallery">Gallery</h2>
+<div class="grid">
+<img src="Hero-Image3.png">
+<img src="bridal-2.webp">
+<img src="salon-interior-BdFSjN4p.jpg">
+<img src="Best-Hair-Salon-in-Islamabad-Pakistan.jpg">
+<img src="IMG-20261229-WA0002.jpg">
+<img src="IMG-20261229-WA0004.jpg">
+<img src="IMG-20261229-WA0006.jpg">
+</div>
+<h2 id="booking">Booking Karein</h2>
 <label>Service chunein</label>
 <select id="service" onchange="showPrice()">
 <option value="Bridal Makeup|15000">Bridal Makeup</option>
 <option value="Party Makeup|3500">Party Makeup</option>
+<option value="Mehndi|1000">Mehndi</option>
 <option value="Hair Cutting|1500">Hair Cutting & Styling</option>
 <option value="Facial|2500">Facial & Skin Care</option>
-<option value="Mehndi|1000">Mehndi</option>
 </select>
 <div id="total">Price: Rs. 15,000</div>
-<label>Date chunein</label>
-<input type="date" id="date">
-<label>Time chunein</label>
-<input type="time" id="time">
+<label>Date chunein</label><input type="date" id="date">
+<label>Time chunein</label><input type="time" id="time">
 <button class="btn wa" onclick="book()">WhatsApp pe Booking Bhejein</button>
 <p style="text-align:center">Roz 11am se 9pm<br>Call / WhatsApp: +92 301 9485263</p>
 </div>
 <script>
-function showGallery(){
- let g=document.getElementById('gallery');
- g.style.display=g.style.display=='grid'?'none':'grid';
-}
-function showPrice(){
- let p=document.getElementById('service').value.split('|')[1];
- document.getElementById('total').innerText='Price: Rs. '+Number(p).toLocaleString();
-}
-function book(){
- let s=document.getElementById('service').value.split('|');
- let d=document.getElementById('date').value;
- let t=document.getElementById('time').value;
- if(!d||!t){alert('Pehle date aur time chunein');return;}
- let msg='Assalam o Alaikum, mujhe booking karni hai.%0AService: '+s[0]+'%0APrice: Rs. '+s[1]+'%0ADate: '+d+'%0ATime: '+t;
- window.open('https://wa.me/923019485263?text='+msg);
-}
+function showPrice(){let p=document.getElementById('service').value.split('|')[1];document.getElementById('total').innerText='Price: Rs. '+Number(p).toLocaleString();}
+function book(){let s=document.getElementById('service').value.split('|');let d=document.getElementById('date').value;let t=document.getElementById('time').value;if(!d||!t){alert('Pehle date aur time chunein');return;}window.open('https://wa.me/923019485263?text=Assalam o Alaikum, mujhe booking karni hai.%0AService: '+s[0]+'%0APrice: Rs. '+s[1]+'%0ADate: '+d+'%0ATime: '+t);}
 </script>
 </body></html>
